@@ -1098,3 +1098,25 @@ img { max-width: 100%; height: auto; }
       font-size: 14px !important;
     }
   }
+/* Touchscreens: geen sleephint */
+@media (pointer: coarse) {
+  .drag-hint { display: none; }
+}
+
+/* Filterbalk op telefoon */
+@media (max-width: 600px) {
+  .filter-pill-track { width: 100%; }
+  .portfolio-wrapper .filter-pill-track .filter-btn {
+    flex: 1 0 auto;
+    padding: 8px 8px;
+    font-size: 11px !important;
+    letter-spacing: 0;
+  }
+}
+
+/* Meer ruimte in de overlay */
+@media (max-width: 768px) {
+  .overlay-box { padding: 24px 22px !important; }
+  .overlay-content { padding-right: 0; }
+  .overlay-title { padding-right: 40px; }
+}

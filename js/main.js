@@ -104,6 +104,7 @@
 
     let isDragging = false;
     new Sortable(grid, {
+      disabled: window.matchMedia('(pointer: coarse)').matches,
       animation: 350,
       ghostClass: 'sortable-ghost',
       onStart: () => { isDragging = true; },
