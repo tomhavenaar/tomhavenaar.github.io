@@ -239,10 +239,6 @@ img { max-width: 100%; height: auto; }
     border-radius: 18px;
   }
 
-  .bento-item.intro-flip-tile:hover .intro-flip-inner {
-    transform: rotateY(180deg);
-  }
-
   .intro-face {
     position: absolute;
     inset: 0;
@@ -1119,4 +1115,76 @@ img { max-width: 100%; height: auto; }
   .overlay-box { padding: 24px 22px !important; }
   .overlay-content { padding-right: 0; }
   .overlay-title { padding-right: 40px; }
+}
+
+/* Intro-overlay als magazinepagina */
+.story {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.story-photo {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center 18%;
+  border-radius: 16px;
+  filter: grayscale(100%) contrast(1.1);
+}
+
+.story-title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  font-style: italic;
+  font-size: 48px;
+  line-height: 0.95;
+  text-transform: uppercase;
+  margin: 0 0 20px;
+  padding-right: 40px;
+}
+
+.story-text p {
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 0 0 18px;
+  color: rgba(0, 0, 0, 0.75);
+}
+
+.story-text .story-lead {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 1.5;
+  color: #000000;
+  margin-bottom: 28px;
+}
+
+.story-quote {
+  font-family: 'Cormorant Garamond', serif;
+  font-style: normal;
+  font-weight: 300;
+  font-size: 32px;
+  line-height: 1.15;
+  margin: 36px 0;
+  padding: 24px 0;
+  border: 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+@media (max-width: 700px) {
+  .story { grid-template-columns: 1fr; gap: 24px; }
+  .story-photo { aspect-ratio: 4 / 3; }
+  .story-title { font-size: 34px; padding-right: 0; }
+  .story-quote { font-size: 24px; margin: 28px 0; }
+}
+
+.story-quote.quote-side { margin: 28px 0 0; }
+.story-quote.quote-inline { display: none; }
+
+@media (max-width: 700px) {
+  .story-quote.quote-side { display: none; }
+  .story-quote.quote-inline { display: block; margin: 28px 0; font-size: 26px; }
 }
