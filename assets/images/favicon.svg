@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg id="Laag_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 280 280">
+<svg id="Laag_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 315 315">
   <style>
-  path { fill: #000; stroke: #000; stroke-width: 9; }
+  path { fill: #000; stroke: #000; }
   @media (prefers-color-scheme: dark) {
     path { fill: #fff; stroke: #fff; }
   }
