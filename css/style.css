@@ -1188,3 +1188,42 @@ img { max-width: 100%; height: auto; }
   .story-quote.quote-side { display: none; }
   .story-quote.quote-inline { display: block; margin: 28px 0; font-size: 26px; }
 }
+
+/* Wit logo rechtsonder in de foto */
+.story-photo-wrap { position: relative; }
+.story-photo-wrap .story-photo { display: block; }
+
+.story-logo {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 34%;
+  fill: #ffffff;
+}
+
+@media (max-width: 700px) {
+  .story-logo { width: 26%; }
+}
+
+/* Quote met aanhalingstekens in onderbroken lijnen */
+.story-quote {
+  --lijn: 1px;       /* dikte van de lijn */
+  --opening: 64px;   /* breedte van de onderbreking */
+  text-align: center;
+  border: 0;
+  padding: 0;
+}
+
+.story-quote::before,
+.story-quote::after {
+  display: block;
+  height: 40px;
+  line-height: 60px;
+  font-size: 56px;
+  background:
+    linear-gradient(currentColor, currentColor) left center / calc(50% - var(--opening) / 2) var(--lijn) no-repeat,
+    linear-gradient(currentColor, currentColor) right center / calc(50% - var(--opening) / 2) var(--lijn) no-repeat;
+}
+
+.story-quote::before { content: "“"; }
+.story-quote::after  { content: "”"; }
