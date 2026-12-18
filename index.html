@@ -24,14 +24,14 @@
         <div class="filter-pill-slider" id="filterSlider"></div>
         <button class="filter-btn active" data-filter="all">Alles</button>
         <button class="filter-btn" data-filter="projecten">Projecten</button>
-        <button class="filter-btn" data-filter="speeltuin">Speeltuin</button>
+        <button class="filter-btn" data-filter="experimenten">Experimenten</button>
         <button class="filter-btn" data-filter="info">Over mij</button>
       </div>
       <div class="drag-hint">Sleep om te herschikken</div>
     </div>
 
     <!-- BENTO GRID -->
-    <div class="bento-grid" id="bentoGrid">
+    <div class="bento-grid" id="bentoGrid" data-filter="all">
       
       <!-- Tegel 1: Fitness Ridderkerk -->
       <div class="bento-item span-2x1 logo-tile" data-category="projecten" data-target-modal="modal-fitness">
@@ -69,13 +69,13 @@
         </div>
       </div>
 
-      <!-- Tegel 3 -->
-      <div class="bento-item span-1x1" data-category="speeltuin" data-target-modal="modal-tegel3">
+      <!-- Tegel 2 -->
+      <div class="bento-item span-1x1" data-category="experimenten" data-target-modal="modal-tegel3">
         <div class="tile-header"><span>02 / LAB</span><span>↗</span></div>
-        <h2 class="tile-title">Tegel 3</h2>
+        <h2 class="tile-title">LAB 1</h2>
       </div>
 
-      <!-- Tegel 4: Editorial (Staande 1x2 tegel met mega-waaier effect) -->
+      <!-- Tegel 3: Editorial (Staande 1x2 tegel met mega-waaier effect) -->
       <div class="bento-item span-1x2 editorial-tile" data-category="projecten" data-target-modal="modal-editorial">
         <div class="tile-header"><span>03 / EDITORIAL</span><span>↗</span></div>
         <div class="editorial-stack-container">
@@ -86,25 +86,39 @@
         </div>
       </div>
 
+      <!-- Tegel 4: Hyrox -->
+      <div class="bento-item span-1x1 hyrox-tile" data-category="info" data-no-overlay="true">
+        <div class="tile-header"><span>04 / HYROX</span></div>
+
+        <div class="hyrox-body">
+          <div class="hyrox-row"><span>Start</span>1:19:55</div>
+          <div class="hyrox-row"><span>Nu</span>
+            <a href="https://results.hyrox.com/season-9/?content=detail&fpid=search&pid=search&idp=LR3MS4JI58EB12&lang=EN_CAP&event=H_LR3MS4JI18B4&pidp=ranking_nav&search%5Bname%5D=Havenaar&search%5Bsex%5D=M&search%5Bage_class%5D=%25&search%5Bnation%5D=%25&search_event=H_LR3MS4JI18B4" target="_blank" rel="noopener noreferrer">1:12:03</a>
+          </div>
+          <div class="hyrox-row"><span>Doel</span>1:05:59</div>
+
+          <div class="hyrox-blocks" role="img" aria-label="Voortgang richting sub 66: 56 procent">
+            <i class="vol"></i><i class="vol"></i><i class="vol"></i><i class="vol"></i>
+            <i class="half"></i><i></i><i></i><i></i>
+          </div>
+
+          <div class="hyrox-next">Next: Amsterdam 23/01/27</div>
+        </div>
+      </div>
+
       <!-- Tegel 5 -->
-      <div class="bento-item span-1x1" data-category="info" data-target-modal="modal-tegel5">
-        <div class="tile-header"><span>04 / INFO</span><span>↗</span></div>
-        <h2 class="tile-title">Tegel 5</h2>
+      <div class="bento-item span-2x1" data-category="projecten" data-target-modal="modal-tegel6">
+        <div class="tile-header"><span>05 / Projecten</span><span>↗</span></div>
+        <h2 class="tile-title">Project 3</h2>
       </div>
 
       <!-- Tegel 6 -->
-      <div class="bento-item span-2x1" data-category="speeltuin" data-target-modal="modal-tegel6">
-        <div class="tile-header"><span>05 / LAB</span><span>↗</span></div>
-        <h2 class="tile-title">Tegel 6</h2>
-      </div>
-
-      <!-- Tegel 7 -->
       <div class="bento-item span-1x1" data-category="projecten" data-target-modal="modal-tegel7">
-        <div class="tile-header"><span>06 / PROJECT</span><span>↗</span></div>
-        <h2 class="tile-title">Tegel 7</h2>
+        <div class="tile-header"><span>06 / Projecten</span><span>↗</span></div>
+        <h2 class="tile-title">Projecten 4</h2>
       </div>
 
-      <!-- Tegel 8: Socials -->
+      <!-- Tegel 7: Socials -->
       <div class="bento-item span-1x1" data-category="info" data-no-overlay="true">
         <div class="tile-header"><span>07 / SOCIAL</span></div>
         <div class="social-icons-center">
@@ -117,7 +131,7 @@
         </div>
       </div>
 
-      <!-- Tegel 9: 08 / INTRO FLIP TEGEL -->
+      <!-- Tegel 8: Intro -->
       <div class="bento-item span-2x2 intro-flip-tile" data-category="info" data-target-modal="modal-tegel9">
         <div class="intro-flip-inner">
           <!-- VOORKANT -->
@@ -138,10 +152,10 @@
       </div>
     </div>
 
-      <!-- Tegel 10 -->
-      <div class="bento-item span-2x1" data-category="projecten" data-target-modal="modal-tegel10">
-        <div class="tile-header"><span>09 / PROJECT</span><span>↗</span></div>
-        <h2 class="tile-title">Tegel 10</h2>
+      <!-- Tegel 9 -->
+      <div class="bento-item span-2x1" data-category="experimenten" data-target-modal="modal-tegel10">
+        <div class="tile-header"><span>09 / LAB</span><span>↗</span></div>
+        <h2 class="tile-title">Lab 2</h2>
       </div>
 
     </div>

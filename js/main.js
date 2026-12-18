@@ -49,6 +49,7 @@
       const filterValue = button.getAttribute('data-filter');
 
       animateGridRearrange(() => {
+        grid.dataset.filter = filterValue;
         const items = Array.from(grid.querySelectorAll('.bento-item'));
 
         if (filterValue === 'all') {
